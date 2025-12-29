@@ -1,0 +1,8 @@
+name = "oura-mcp-worker"
+main = "src/index.ts"
+compatibility_date = "2024-11-12"
+
+[vars]
+OURA_API_URL = "https://api.ouraring.com/v2"
+
+# You will need to set OURA_ACCESS_TOKEN via `wrangler secret put OURA_ACCESS_TOKEN`
